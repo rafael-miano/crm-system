@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../vendor/filament/**/*.blade.php';
+@source '../../../../storage/framework/views/*.php';
+@source '../../../views/**/*.blade.php';
+
+@layer components {
+	/* Force white text and icons for success buttons */
+	.fi-btn.fi-color-success { @apply !text-white hover:!text-white; }
+	.fi-btn.fi-color-success .fi-icon,
+	.fi-btn.fi-color-success svg { @apply !text-white; }
+
+	.dark .fi-btn.fi-color-success { @apply !text-white hover:!text-white; }
+	.dark .fi-btn.fi-color-success .fi-icon,
+	.dark .fi-btn.fi-color-success svg { @apply !text-white; }
+}
